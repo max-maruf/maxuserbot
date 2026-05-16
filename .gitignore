@@ -1,0 +1,12 @@
+config.json
+*.pyc
+__pycache__/
+*.c
+build/
+max.py
+auto.py
+submit.py
+maxauto_multi_bot.json
+setup.py
+*.py
+!run.py
